@@ -1,0 +1,16 @@
+[
+  {
+    "nombre": "Benito",
+    "edad": "2 años",
+    "animal": "perro",
+    "color": "blanco",
+    "enfermedad": "vomito"
+  },
+  {
+    "nombre": "Luna",
+    "edad": "3 años",
+    "animal": "Erizo",
+    "color": "Blanco",
+    "enfermedad": "Diarrea"
+  }
+]
